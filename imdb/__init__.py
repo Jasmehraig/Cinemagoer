@@ -23,7 +23,7 @@ the IMDb web pages, or a SQL database.
 from __future__ import absolute_import, division, print_function, unicode_literals
 from imdb.version import __version__
 
-__all__ = ['IMDb', 'IMDbError', 'Movie', 'Person', 'Character', 'Company',
+__all__ = ['Cinemagoer', 'IMDb', 'IMDbError', 'Movie', 'Person', 'Character', 'Company',
            'available_access_systems']
 
 VERSION = __version__
